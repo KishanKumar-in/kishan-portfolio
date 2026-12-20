@@ -1,7 +1,8 @@
 /* Editable profile configuration — add your public links anytime */
 const PROFILE = {
   name: "Kishan Kumar",
-  email: "", // e.g. "you@domain.com" — leave empty to keep Copy Brief mode only
+  email: "kishan.kumar.in@outlook.com",
+  linkedin: "https://www.linkedin.com/in/kishan-kumar-in/",
   buyMeACoffee: "https://buymeacoffee.com/2k74bnnww5d",
 };
 
@@ -727,7 +728,8 @@ const contactHint = document.getElementById("contactHint");
 
 if (PROFILE.email) {
   emailBriefLink.classList.remove("hidden");
-  contactHint.textContent = "Direct email: " + PROFILE.email;
+  contactHint.textContent =
+    "Use the brief form to copy a structured summary or open a pre-filled email draft.";
 }
 
 function composeBrief() {

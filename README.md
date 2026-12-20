@@ -1,5 +1,7 @@
 # Kishan Kumar — Portfolio
 
+Live at `https://kishankumar-in.github.io/`
+
 Zero-dependency static portfolio site showcasing five real shipped products:
 
 - **Papertrail** — `https://papertrail-three.vercel.app` (443 browser-local work tools)
@@ -18,8 +20,8 @@ Open `http://localhost:4173`.
 
 ## Deploy to GitHub Pages
 
-Push to the `main` branch. `.github/workflows/pages.yml` publishes the static site automatically via GitHub Pages.
+Push to the `main` branch of `KishanKumar-in/KishanKumar-in.github.io`. `.github/workflows/pages.yml` publishes the static site automatically to the root URL.
 
-## Add contact links
+## Contact links
 
-Edit the `PROFILE` object at the top of `app.js` to set your public email address (optional).
+Public contact links (email, LinkedIn, GitHub, Buy Me a Coffee) are configured in `PROFILE` at the top of `app.js` and `#contactLinks` in `index.html`.
